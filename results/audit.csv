@@ -1,0 +1,151 @@
+﻿setting,qid,question,reference,output,passage_ids,evidence_hit,classification
+none,1,Is signboard tax annual or monthly?,annual,Unknown,,0,baseline miss
+none,2,What percentage is shown for a new advertising sign in the second half of the year?,50%,Unknown,,0,baseline miss
+none,3,Is income tax described as annual or weekly?,annual,Unknown,,0,baseline miss
+none,4,What turnover percentage does the income brief give for minimum tax?,1%,Unknown,,0,baseline miss
+none,5,How many million riel does the property deduction equal?,100,Unknown,,0,baseline miss
+none,6,What percentage of property value enters the formula before deduction?,80%,Unknown,,0,baseline miss
+none,7,Which other product group is named alongside alcohol in the public lighting brief?,tobacco,Unknown,,0,baseline miss
+none,8,What percentage is multiplied by the dollar amount in the public lighting examples?,5%,Unknown,,0,baseline miss
+none,9,Is the transport tax annual or monthly?,annual,Unknown,,0,baseline miss
+none,10,"Which appears in the transport definition, boats or buildings?",boats,Boats appear in the transport definition.,,0,baseline miss
+none,11,What percentage is used for accommodation tax?,2%,Unknown,,0,baseline miss
+none,12,"Which type of accommodation is named in the opening definition, hotels or tents?",hotels,Tents,,0,baseline miss
+none,13,What annual percentage is used for unused land?,2%,Unknown,,0,baseline miss
+none,14,Is unused land tax annual or monthly?,annual,Unknown,,0,baseline miss
+none,15,"What company interests are explicitly named for transfer, shares or salaries?",shares,Cambodian GDT tax summaries indicate that the company interests explicitly named for,,0,baseline miss
+none,16,What percentage is given for stamp duty on real estate transfers in the brief?,4%,Unknown,,0,baseline miss
+none,17,Is property rental tax monthly or annual?,monthly,Annual,,0,baseline miss
+none,18,What percentage does the rental brief use for rent?,10%,Unknown,,0,baseline miss
+none,19,Is patent tax annual or monthly?,annual,Unknown,,0,baseline miss
+none,20,How many riel are listed for a small taxpayer in the patent table?,400000,Unknown,,0,baseline miss
+none,21,Which percentage is listed for beer in the specific tax brief?,30%,Unknown,,0,baseline miss
+none,22,Which percentage is listed for energy drinks in the specific tax brief?,15%,Unknown,,0,baseline miss
+none,23,Which VAT percentage is listed for domestic supplies in the rate table?,10%,Unknown,,0,baseline miss
+none,24,Which VAT percentage is listed for exports?,0%,Unknown,,0,baseline miss
+none,25,Is salary tax monthly or annual?,monthly,Unknown,,0,baseline miss
+none,26,Which salary withholding percentage is given for a nonresident?,20%,Unknown,,0,baseline miss
+none,27,How many riel are listed for a medium taxpayer in the patent table?,1200000,Unknown,,0,baseline miss
+none,28,Which percentage is listed for cigarettes in the specific tax brief?,20%,Unknown,,0,baseline miss
+none,29,Does the VAT definition refer to every stage of supply or only the final stage?,every stage,Unknown,,0,baseline miss
+none,30,Which percentage is given for fringe benefits in the salary brief?,20%,Unknown,,0,baseline miss
+short1,1,Is signboard tax annual or monthly?,annual,Unknown,F256-01@668,0,retrieval
+short1,2,What percentage is shown for a new advertising sign in the second half of the year?,50%,Unknown,F256-01@668,1,generation
+short1,3,Is income tax described as annual or weekly?,annual,Unknown,B02@3106,0,retrieval
+short1,4,What turnover percentage does the income brief give for minimum tax?,1%,1%,B02@286,1,correct
+short1,5,How many million riel does the property deduction equal?,100,Unknown,F251-27@83,1,generation
+short1,6,What percentage of property value enters the formula before deduction?,80%,80%,F251-27@0,1,correct
+short1,7,Which other product group is named alongside alcohol in the public lighting brief?,tobacco,Unknown,B04@85,1,generation
+short1,8,What percentage is multiplied by the dollar amount in the public lighting examples?,5%,550 5%,B04@1939,1,generation
+short1,9,Is the transport tax annual or monthly?,annual,Unknown,F91-11@1263,0,retrieval
+short1,10,"Which appears in the transport definition, boats or buildings?",boats,Unknown,B05@191,1,generation
+short1,11,What percentage is used for accommodation tax?,2%,2%,B06@1024,1,correct
+short1,12,"Which type of accommodation is named in the opening definition, hotels or tents?",hotels,Tents,B06@94,1,generation
+short1,13,What annual percentage is used for unused land?,2%,Unknown,F89-11@0,1,generation
+short1,14,Is unused land tax annual or monthly?,annual,Unknown,B07@2987,0,retrieval
+short1,15,"What company interests are explicitly named for transfer, shares or salaries?",shares,Unknown,B08@95,1,generation
+short1,16,What percentage is given for stamp duty on real estate transfers in the brief?,4%,4%,F253-15@0,1,correct
+short1,17,Is property rental tax monthly or annual?,monthly,Unknown,B09@0,1,generation
+short1,18,What percentage does the rental brief use for rent?,10%,10%,B09@1790,1,correct
+short1,19,Is patent tax annual or monthly?,annual,Unknown,B10@563,0,retrieval
+short1,20,How many riel are listed for a small taxpayer in the patent table?,400000,Unknown,B10@747,1,generation
+short1,21,Which percentage is listed for beer in the specific tax brief?,30%,25%,B11@2312,1,generation
+short1,22,Which percentage is listed for energy drinks in the specific tax brief?,15%,15%,B11@2405,1,correct
+short1,23,Which VAT percentage is listed for domestic supplies in the rate table?,10%,10%,B12@5172,1,correct
+short1,24,Which VAT percentage is listed for exports?,0%,10%,B12@5172,1,generation
+short1,25,Is salary tax monthly or annual?,monthly,Annual,B13@4616,0,retrieval
+short1,26,Which salary withholding percentage is given for a nonresident?,20%,20%,B13@4711,1,correct
+short1,27,How many riel are listed for a medium taxpayer in the patent table?,1200000,Unknown,B10@747,1,generation
+short1,28,Which percentage is listed for cigarettes in the specific tax brief?,20%,15%,B11@2405,1,generation
+short1,29,Does the VAT definition refer to every stage of supply or only the final stage?,every stage,Unknown,B12@6087,0,retrieval
+short1,30,Which percentage is given for fringe benefits in the salary brief?,20%,20%,F264-05@0,1,correct
+short2,1,Is signboard tax annual or monthly?,annual,Unknown,F256-01@668 B01@0,1,generation
+short2,2,What percentage is shown for a new advertising sign in the second half of the year?,50%,50%,F256-01@668 B01@3639,1,correct
+short2,3,Is income tax described as annual or weekly?,annual,Unknown,B02@3106 B02@0,1,generation
+short2,4,What turnover percentage does the income brief give for minimum tax?,1%,1%,B02@286 F90-14@0,1,correct
+short2,5,How many million riel does the property deduction equal?,100,Unknown,F251-27@83 B03@2389,1,generation
+short2,6,What percentage of property value enters the formula before deduction?,80%,80%,F251-27@0 F251-28@0,1,correct
+short2,7,Which other product group is named alongside alcohol in the public lighting brief?,tobacco,Unknown,B04@85 B04@182,1,generation
+short2,8,What percentage is multiplied by the dollar amount in the public lighting examples?,5%,550 5%,B04@1939 B04@2131,1,generation
+short2,9,Is the transport tax annual or monthly?,annual,Unknown,F91-11@1263 B05@0,1,generation
+short2,10,"Which appears in the transport definition, boats or buildings?",boats,Boats,B05@191 B08@5496,1,correct
+short2,11,What percentage is used for accommodation tax?,2%,2%,B06@1024 B06@1118,1,correct
+short2,12,"Which type of accommodation is named in the opening definition, hotels or tents?",hotels,Tents,B06@94 B06@375,1,generation
+short2,13,What annual percentage is used for unused land?,2%,Unknown,F89-11@0 B07@1774,1,generation
+short2,14,Is unused land tax annual or monthly?,annual,Unknown,B07@2987 B07@2519,0,retrieval
+short2,15,"What company interests are explicitly named for transfer, shares or salaries?",shares,Cambodian GDT tax summaries include companies that are explicitly named for transfer,B08@95 F267-03@0,1,generation
+short2,16,What percentage is given for stamp duty on real estate transfers in the brief?,4%,4%,F253-15@0 F253-20@441,1,correct
+short2,17,Is property rental tax monthly or annual?,monthly,Annual,B09@0 B09@1693,1,generation
+short2,18,What percentage does the rental brief use for rent?,10%,10%,B09@1790 B09@2816,1,correct
+short2,19,Is patent tax annual or monthly?,annual,Unknown,B10@563 B10@0,1,generation
+short2,20,How many riel are listed for a small taxpayer in the patent table?,400000,Unknown,B10@747 F86-04@97,1,generation
+short2,21,Which percentage is listed for beer in the specific tax brief?,30%,25%,B11@2312 B11@2223,1,generation
+short2,22,Which percentage is listed for energy drinks in the specific tax brief?,15%,10% លើទឹកផ្ល,B11@2405 B11@2501,1,generation
+short2,23,Which VAT percentage is listed for domestic supplies in the rate table?,10%,10%,B12@5172 F92-14@445,1,correct
+short2,24,Which VAT percentage is listed for exports?,0%,10%,B12@5172 B12@1202,1,generation
+short2,25,Is salary tax monthly or annual?,monthly,Annual,B13@4616 B13@5084,1,generation
+short2,26,Which salary withholding percentage is given for a nonresident?,20%,Unknown,B13@4711 B13@4616,1,generation
+short2,27,How many riel are listed for a medium taxpayer in the patent table?,1200000,1 200 000 ៛,B10@747 F86-04@97,1,correct
+short2,28,Which percentage is listed for cigarettes in the specific tax brief?,20%,15%,B11@2405 F92-01@175,1,generation
+short2,29,Does the VAT definition refer to every stage of supply or only the final stage?,every stage,Unknown,B12@6087 B05@4632,0,retrieval
+short2,30,Which percentage is given for fringe benefits in the salary brief?,20%,20%,F264-05@0 B13@4807,1,correct
+long1,1,Is signboard tax annual or monthly?,annual,Unknown,F256-01@608,0,retrieval
+long1,2,What percentage is shown for a new advertising sign in the second half of the year?,50%,Unknown,B01@3567,0,retrieval
+long1,3,Is income tax described as annual or weekly?,annual,Unknown,B02@3093,0,retrieval
+long1,4,What turnover percentage does the income brief give for minimum tax?,1%,1%,F90-14@0,1,correct
+long1,5,How many million riel does the property deduction equal?,100,Unknown,F251-27@110,1,generation
+long1,6,What percentage of property value enters the formula before deduction?,80%,80%,B03@2253,1,correct
+long1,7,Which other product group is named alongside alcohol in the public lighting brief?,tobacco,Unknown,B04@0,1,generation
+long1,8,What percentage is multiplied by the dollar amount in the public lighting examples?,5%,550 000%,B04@1917,1,generation
+long1,9,Is the transport tax annual or monthly?,annual,Unknown,F91-11@1263,0,retrieval
+long1,10,"Which appears in the transport definition, boats or buildings?",boats,Unknown,B05@220,1,generation
+long1,11,What percentage is used for accommodation tax?,2%,2%,B06@1044,1,correct
+long1,12,"Which type of accommodation is named in the opening definition, hotels or tents?",hotels,Tents,B06@312,1,generation
+long1,13,What annual percentage is used for unused land?,2%,Unknown,F89-14@0,1,generation
+long1,14,Is unused land tax annual or monthly?,annual,Unknown,B07@2438,0,retrieval
+long1,15,"What company interests are explicitly named for transfer, shares or salaries?",shares,Unknown,F267-03@0,1,generation
+long1,16,What percentage is given for stamp duty on real estate transfers in the brief?,4%,4%,F253-15@0,1,correct
+long1,17,Is property rental tax monthly or annual?,monthly,Unknown,B09@0,1,generation
+long1,18,What percentage does the rental brief use for rent?,10%,10%,B09@1782,1,correct
+long1,19,Is patent tax annual or monthly?,annual,Unknown,B10@1790,0,retrieval
+long1,20,How many riel are listed for a small taxpayer in the patent table?,400000,Unknown,B10@755,1,generation
+long1,21,Which percentage is listed for beer in the specific tax brief?,30%,35%,B11@2257,1,generation
+long1,22,Which percentage is listed for energy drinks in the specific tax brief?,15%,5%,B11@2471,1,generation
+long1,23,Which VAT percentage is listed for domestic supplies in the rate table?,10%,10%,B12@5103,1,correct
+long1,24,Which VAT percentage is listed for exports?,0%,0%,B12@5209,1,correct
+long1,25,Is salary tax monthly or annual?,monthly,Unknown,B13@3111,0,retrieval
+long1,26,Which salary withholding percentage is given for a nonresident?,20%,20%,B13@4613,0,correct
+long1,27,How many riel are listed for a medium taxpayer in the patent table?,1200000,Unknown,B10@755,1,generation
+long1,28,Which percentage is listed for cigarettes in the specific tax brief?,20%,25%,B11@2363,1,generation
+long1,29,Does the VAT definition refer to every stage of supply or only the final stage?,every stage,Unknown,B12@4463,0,retrieval
+long1,30,Which percentage is given for fringe benefits in the salary brief?,20%,20%,F264-05@0,1,correct
+long2,1,Is signboard tax annual or monthly?,annual,Unknown,F256-01@608 B01@2373,0,retrieval
+long2,2,What percentage is shown for a new advertising sign in the second half of the year?,50%,Unknown,B01@3567 F256-01@716,1,generation
+long2,3,Is income tax described as annual or weekly?,annual,Unknown,B02@3093 B02@0,1,generation
+long2,4,What turnover percentage does the income brief give for minimum tax?,1%,1%,F90-14@0 B02@308,1,correct
+long2,5,How many million riel does the property deduction equal?,100,Unknown,F251-27@110 B03@2352,1,generation
+long2,6,What percentage of property value enters the formula before deduction?,80%,80%,B03@2253 F251-28@0,1,correct
+long2,7,Which other product group is named alongside alcohol in the public lighting brief?,tobacco,Unknown,B04@0 B04@216,1,generation
+long2,8,What percentage is multiplied by the dollar amount in the public lighting examples?,5%,550%,B04@1917 B04@1813,1,generation
+long2,9,Is the transport tax annual or monthly?,annual,Unknown,F91-11@1263 F91-11@1155,0,retrieval
+long2,10,"Which appears in the transport definition, boats or buildings?",boats,Boats,B05@220 B08@5495,1,correct
+long2,11,What percentage is used for accommodation tax?,2%,2%,B06@1044 B06@1778,1,correct
+long2,12,"Which type of accommodation is named in the opening definition, hotels or tents?",hotels,Tents,B06@312 B06@1466,1,generation
+long2,13,What annual percentage is used for unused land?,2%,Unknown,F89-14@0 F89-11@0,1,generation
+long2,14,Is unused land tax annual or monthly?,annual,Annual,B07@2438 B07@2547,0,correct
+long2,15,"What company interests are explicitly named for transfer, shares or salaries?",shares,Cambodian GDT tax summaries in English.,F267-03@0 B08@109,1,generation
+long2,16,What percentage is given for stamp duty on real estate transfers in the brief?,4%,4%,F253-15@0 F253-16@0,1,correct
+long2,17,Is property rental tax monthly or annual?,monthly,Annual,B09@0 B09@1682,1,generation
+long2,18,What percentage does the rental brief use for rent?,10%,10%,B09@1782 B09@2861,1,correct
+long2,19,Is patent tax annual or monthly?,annual,Unknown,B10@1790 B10@544,0,retrieval
+long2,20,How many riel are listed for a small taxpayer in the patent table?,400000,Unknown,B10@755 F86-04@0,1,generation
+long2,21,Which percentage is listed for beer in the specific tax brief?,30%,35%,B11@2257 F92-04@526,1,generation
+long2,22,Which percentage is listed for energy drinks in the specific tax brief?,15%,5%,B11@2471 F92-14@218,1,generation
+long2,23,Which VAT percentage is listed for domestic supplies in the rate table?,10%,10%,B12@5103 F92-14@432,1,correct
+long2,24,Which VAT percentage is listed for exports?,0%,0%,B12@5209 B12@1161,1,correct
+long2,25,Is salary tax monthly or annual?,monthly,Unknown,B13@3111 B13@1301,0,retrieval
+long2,26,Which salary withholding percentage is given for a nonresident?,20%,20%,B13@4613 F264-03@436,0,correct
+long2,27,How many riel are listed for a medium taxpayer in the patent table?,1200000,1 200 000 ៛,B10@755 F86-04@100,1,correct
+long2,28,Which percentage is listed for cigarettes in the specific tax brief?,20%,10%,B11@2363 F92-01@215,1,generation
+long2,29,Does the VAT definition refer to every stage of supply or only the final stage?,every stage,Unknown,B12@4463 B08@6628,0,retrieval
+long2,30,Which percentage is given for fringe benefits in the salary brief?,20%,20%,F264-05@0 F264-06@0,1,correct

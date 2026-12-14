@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tax Atlas · Cambodia</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172f34;background:#f3f6f4;font:16px/1.6 system-ui,"Noto Sans Khmer",sans-serif}main,header{max-width:1060px;margin:auto;padding:0 24px}header,form,.bar,aside{display:flex;align-items:center;gap:12px}header{height:80px;justify-content:space-between}header b{font-size:20px}b span{color:#0c7265}a{color:#126d63;text-underline-offset:4px}header a{font-size:14px}.hero{background:#113e40;color:white;padding:36px;border-radius:18px}small,label,.bar{font-size:13px}small{letter-spacing:.1em;font-weight:bold;color:#87dfc4}h1{font-size:clamp(26px,4vw,42px);line-height:1.2;letter-spacing:-.03em;margin:10px 0 22px}input,button,select{font:inherit;border:0;border-radius:8px;padding:11px 14px;min-width:0}input{flex:1}button{cursor:pointer;font-weight:600;background:#c1f0bc;color:#103831}button:hover{background:#addeb0}select{max-width:100%;padding:8px 10px;background:#235456;color:white;border:1px solid #56817e}aside{margin-top:15px;flex-wrap:wrap}aside label{display:flex;align-items:center;gap:7px;max-width:100%}aside [hidden]{display:none}.bar{justify-content:space-between;margin:22px 0 12px;color:#486364}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}article,#draft{padding:20px 22px;background:white;border:1px solid #dde6e2;border-radius:12px;overflow-wrap:anywhere}article h3{margin:6px 0;font-size:19px}article p,summary{line-height:1.9}article div{color:#48736b;font-size:13px}article a{font-size:14px}summary{cursor:pointer;color:#176a62}details p{white-space:pre-line;max-height:340px;overflow:auto}#draft{background:#fff3d5;margin-top:16px}footer{font-size:13px;color:#53696c;padding:30px 0}.note{margin-top:14px;font-size:13px;color:#c0d9d4} @media(max-width:700px){main,header{padding:0 14px}.hero{padding:22px 15px}.grid{grid-template-columns:1fr}aside label{width:100%}select{flex:1}form{gap:6px}button{padding:11px}header b{font-size:17px}}
+</style><header><b>Tax <span>Atlas</span> · Cambodia</b><a href="https://www.tax.gov.kh/kh/tax-types-briefly" target="_blank" rel="noopener">GDT directory ↗</a></header>
+<main><section class="hero"><small id="meta">CAMBODIA / GDT</small><h1>Search Cambodia’s 13 tax types</h1>
+<form id="form"><input type="search" id="q" placeholder="Search in Khmer or English" maxlength="180" aria-label="Search query"><button>Search</button></form>
+<aside><label>Topic<select id="topic"><option value="0">All tax types</option></select></label><label>Method<select id="method"><option>BM25</option></select></label><label hidden id="asklabel"><input type="checkbox" id="ask">Generate a draft</label></aside>
+<div class="note">Khmer source text · Try អាករលើតម្លៃបន្ថែម or Patent Tax. Historical material for study only. Check current GDT guidance before acting.</div></section>
+<div id="draft" hidden></div><div class="bar" aria-live="polite" id="status"></div><section class="grid" id="results"></section>
+<footer>Independent course project · GDT is the source of the documents. This is not an official GDT service. Never enter personal tax information.</footer></main>
+<script>
+const el=id=>document.getElementById(id), add=(parent,tag,s)=>{const a=document.createElement(tag);a.textContent=s;parent.append(a);return a};
+let initialized=false,serial=0;
+async function run(){
+ const id=++serial,q=el('q').value.trim(),params=new URLSearchParams({q,method:el('method').value,topic:el('topic').value,ask:el('ask').checked?'1':'0'});
+ el('status').textContent='Searching…';el('draft').hidden=true;el('results').replaceChildren();
+ try{
+ const r=await fetch('/search?'+params),data=await r.json();if(id!==serial)return;
+ if(!initialized){initialized=true;data.topics.forEach(t=>el('topic').add(new Option(t.en,t.id)));data.methods.slice(1).forEach(m=>el('method').add(new Option(m,m)));el('asklabel').hidden=!data.canAsk;el('meta').textContent='GDT   /   '+data.count.toLocaleString('en')+' PASSAGES'}
+ el('status').textContent=(q?'Top matches':'Browse sources')+' · '+data.rows.length+' shown · '+data.ms+' ms retrieval';
+ if(!data.rows.length)el('status').textContent='No matches. Try another phrase or clear the topic filter.';
+ if(data.answer){el('draft').hidden=false;el('draft').textContent='Unverified model draft · '+data.answer+' · Check the cited excerpts below.'}
+ for(const d of data.rows){const t=data.topics[d.topic-1],a=add(el('results'),'article','');
+ add(a,'div',d.id+'  /  '+(d.parent.startsWith('B')?t.date:'GDT FAQ'));add(a,'h3',t.en);add(a,'strong',d.title);add(a,'p',d.text);
+ const det=add(a,'details','');add(det,'summary','Read full context');add(det,'p',d.body);
+ const link=add(a,'a','Open GDT source ↗');link.href=d.url;link.target='_blank';link.rel='noopener';}
+ }catch(e){el('status').textContent='Search failed. Check the local server.'}
+}
+el('form').onsubmit=e=>{e.preventDefault();run()};['method','topic','ask'].forEach(k=>el(k).onchange=run);run()
+</script></html>

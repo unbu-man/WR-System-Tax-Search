@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+models/
+data/raw/
+data/*.jsonl
+data/*.npy
+data/*.npz
+data/cache/
+review/
+*.partial
+.ipynb_checkpoints/

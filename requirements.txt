@@ -1,0 +1,4 @@
+beautifulsoup4==4.15.0
+lxml>=5,<7
+regex>=2024.5
+numpy>=1.26,<3
